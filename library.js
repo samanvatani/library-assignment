@@ -28,12 +28,10 @@ let user = {
     const bookIndex = library.findIndex((book) => book.title === bookTitle);
 
     if (bookIndex === -1) {
-      console.log(`Book(${bookTitle}) not found in the library.`);
+      console.log(`(${bookTitle}) not found in the library.`);
       return;
     }
-
     const book = library[bookIndex];
-
     if (book.available) {
       book.available = false;
       this.borrowedBooks.push(book.title);
